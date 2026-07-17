@@ -1,0 +1,16 @@
+body {
+  background-color: ivory;
+}
+
+.grid-box {
+  background-color: darkslateblue;
+  color: white;
+  padding: 40px 10px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.card-img-top{
+    height: 200px;
+    object-fit: contain;
+    padding: 15px;
+}
